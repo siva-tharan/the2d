@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="THE2D offers comprehensive IT services in Perambalur, including expert Cybersecurity, Web Development, PC & Laptop Repair, Network Solutions, Data Backup & Recovery, and Custom Billing Solutions. Enhance your business's digital presence and security with our tailored IT support.">
+    <meta name="keywords" content="IT services Perambalur, cybersecurity solutions, web development company Perambalur, PC repair services, laptop repair, network security, data backup, data recovery, billing software, custom IT solutions, Perambalur tech support, Tamil Nadu IT services">
+    <meta name="author" content="THE2D">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="IN-TN">
+    <meta name="geo.placename" content="Perambalur">
+    <meta name="geo.position" content="11.2345;78.8901"> <!-- Replace with actual coordinates of Perambalur -->
+    <meta name="ICBM" content="11.2345, 78.8901"> <!-- Replace with actual coordinates of Perambalur -->
+    <title>THE2D | Our Services</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <!-- Embedded Custom CSS -->
+    <style>
+        :root {
+            --primary: #5a2e96; /* A shade of purple */
+            --primary-dark: #3f1e6b; /* A darker purple */
+            --secondary: #6c757d;
+            --dark: #212529; /* Black */
+            --light: #f8f9fa;
+            --cta-background: #212525; /* Black background for CTA section */
+            --cta-text-color: #ffffff; /* White text for CTA section */
+            --cta-button-bg: #5a2e96; /* Purple button background */
+            --cta-button-text: #ffffff; /* White button text */
+            --cta-button-hover-bg: #3f1e6b; /* Darker purple on hover */
+        }
+
+        /* Base Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            padding-top: 80px;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        .navbar {
+            box-shadow: 0 2px 30px rgba(0,0,0,0.1);
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            transition: all 0.4s ease;
+            padding: 15px 0;
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand:hover {
+            transform: scale(1.05);
+        }
+
+        .nav-link {
+            font-weight: 500;
+            padding: 0.5rem 1.2rem !important;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--primary) !important;
+        }
+
+        .nav-link.active:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 1.2rem;
+            width: calc(100% - 2.4rem);
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            animation: underlineGrow 0.3s ease-out;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 120px 0 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section:before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 300px;
+            height: 300px;
+            background: rgba(90, 46, 150, 0.1); /* Adjusted to primary purple */
+            border-radius: 50%;
+            z-index: 0;
+            animation: pulse 8s infinite alternate;
+        }
+
+        .hero-section:after {
+            content: '';
+            position: absolute;
+            bottom: -100px;
+            left: -100px;
+            width: 400px;
+            height: 400px;
+            background: rgba(90, 46, 150, 0.05); /* Adjusted to primary purple */
+            border-radius: 50%;
+            z-index: 0;
+            animation: pulse 10s infinite alternate;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            margin-bottom: 30px;
+            max-width: 500px; /* Constrain width for better readability */
+            margin-left: auto; /* Center the text block */
+            margin-right: auto; /* Center the text block */
+        }
+
+        .hero-image {
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transform: perspective(1000px) rotateY(-10deg);
+            transition: all 0.5s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-image:hover {
+            transform: perspective(1000px) rotateY(0deg);
+        }
+
+        /* Services */
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            animation: underlineGrow 0.5s ease-out;
+        }
+
+        .section-subtitle {
+            color: var(--secondary);
+            margin-bottom: 40px;
+        }
+
+        .service-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.4s ease;
+            height: 100%;
+            border-top: 4px solid var(--primary); /* Uses new primary purple */
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .service-card.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(90, 46, 150, 0.03) 0%, rgba(90, 46, 150, 0.01) 100%); /* Purple tint for service card background */
+            z-index: -1;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(90, 46, 150, 0.1); /* Uses new primary purple */
+            border-radius: 20px;
+            color: var(--primary); /* Uses new primary purple */
+            font-size: 36px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            background: var(--primary); /* Uses new primary purple */
+            color: white;
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); /* Uses new primary purple gradient */
+            color: white;
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats-section:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.2;
+            z-index: 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .stat-item.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            color: rgba(255,255,255,0.9);
+        }
+
+        /* Testimonials */
+        .testimonial-card {
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            position: relative;
+            margin: 15px;
+            background: white;
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: scale(0.95);
+        }
+
+        .testimonial-card.animate {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-card:before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(90, 46, 150, 0.1); /* Adjusted to primary purple */
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+
+        .testimonial-text {
+            position: relative;
+            z-index: 1;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+
+        .testimonial-author img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 15px;
+            object-fit: cover;
+            border: 3px solid var(--primary); /* Uses new primary purple */
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--cta-background); /* Black background for CTA */
+            color: var(--cta-text-color); /* White text for CTA */
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%); /* Lighter opacity for pattern on black */
+            animation: rotate 20s linear infinite;
+            z-index: 0;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-title {
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .cta-btn {
+            background: var(--cta-button-bg); /* Purple button background */
+            color: var(--cta-button-text); /* White button text */
+            font-weight: 600;
+            padding: 12px 30px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border: none; /* Remove default bootstrap button border */
+        }
+
+        .cta-btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: all 0.5s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--cta-button-hover-bg); /* Darker purple on hover */
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3); /* Slightly stronger shadow on hover */
+        }
+
+        .cta-btn:hover:before {
+            left: 100%;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+            position: relative;
+        }
+
+        .footer:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-dark)); /* Uses new primary purple gradient */
+        }
+
+        .footer-links h5 {
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-links h5:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--primary); /* Uses new primary purple */
+            transition: all 0.3s ease;
+        }
+
+        .footer-links h5:hover:after {
+            width: 80px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary); /* Uses new primary purple */
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            margin-top: 30px;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary); /* Uses new primary purple */
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            box-shadow: 0 5px 20px rgba(90, 46, 150, 0.3); /* Adjusted shadow color */
+            z-index: 99;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-dark); /* Uses new primary dark purple */
+            transform: translateY(-3px) scale(1.1);
+        }
+
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* General Primary Button Styling */
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            border-color: var(--primary-dark);
+        }
+
+        /* Adjust elements using text-primary or other primary colors */
+        .navbar-brand .text-primary,
+        .hero-content .text-primary {
+            color: var(--primary) !important;
+        }
+
+        /* Animations */
+        @keyframes underlineGrow {
+            from {
+                width: 0;
+            }
+            to {
+                width: 50px;
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            100% {
+                transform: scale(1.1);
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 992px) {
+            .hero-section {
+                padding: 100px 0 80px;
+                text-align: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-image {
+                margin-top: 50px;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-brand {
+                font-size: 1.5rem;
+            }
+
+            .hero-section {
+                padding: 80px 0 60px;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .stat-item {
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+
+    <!-- Schema.org for Professional Service -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "THE2D",
+      "url": "https://the2d.com/services.html",
+      "logo": "https://the2d.com/images/logo.png",
+      "telephone": "+91 9876543210",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Tech Street",
+        "addressLocality": "Perambalur",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600001",
+        "addressCountry": "IN"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      "serviceType": [
+        "Cybersecurity Services",
+        "Web Development",
+        "PC Repair",
+        "Laptop Repair",
+        "Network Solutions",
+        "Data Backup Services",
+        "Data Recovery Services",
+        "Custom Billing Solutions"
+      ],
+      "areaServed": {
+        "@type": "State",
+        "name": "Tamil Nadu"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navbar (Copied from index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-alt text-primary me-2"></i> THE2D
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="btn btn-primary ms-2" href="contact.html">Get Started</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section for Services Page -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center hero-content">
+                    <h1 class="hero-title display-4 fw-bold animate__animated animate__fadeInDown">Our Comprehensive IT Services</h1>
+                    <p class="hero-subtitle text-center animate__animated animate__fadeIn animate__delay-1s">Expert solutions tailored for your business needs in cybersecurity, web development, and IT support.</p>
+                    <div class="mt-4 animate__animated animate__fadeIn animate__delay-1s">
+                        <a href="contact.html" class="btn btn-primary btn-lg px-4">Request a Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services Section -->
+    <section class="py-5 my-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title d-inline-block animate__animated animate__fadeIn">Explore Our Offerings</h2>
+                <p class="section-subtitle animate__animated animate__fadeIn animate__delay-1s">We provide end-to-end IT solutions to empower your digital presence and operations.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Service Card: Cybersecurity -->
+                <div class="col-md-6 col-lg-4" id="cybersecurity">
+                    <div class="card service-card h-100 animate__animated animate__fadeInUp">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Cybersecurity Solutions</h3>
+                            <p class="text-muted">Advanced protection against digital threats, data breaches, and ransomware with 24/7 monitoring.</p>
+                            <ul class="list-unstyled text-start small mt-3">
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Network Security</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Vulnerability Assessment</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Data Encryption</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Incident Response</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Employee Training</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary mt-3">Get Security Audit</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card: Web Development -->
+                <div class="col-md-6 col-lg-4" id="webdev">
+                    <div class="card service-card h-100 animate__animated animate__fadeInUp animate__delay-1s">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3>Web Development</h3>
+                            <p class="text-muted">Crafting responsive, high-performance websites and web applications tailored to your brand.</p>
+                            <ul class="list-unstyled text-start small mt-3">
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Custom Website Design</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> E-commerce Solutions</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> SEO Optimization</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> CMS Integration</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Web Application Development</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary mt-3">Request Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card: PC Services -->
+                <div class="col-md-6 col-lg-4" id="pcservices">
+                    <div class="card service-card h-100 animate__animated animate__fadeInUp animate__delay-2s">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <h3>PC & Laptop Services</h3>
+                            <p class="text-muted">Expert diagnostics, repair, and maintenance for all your desktop and laptop needs.</p>
+                            <ul class="list-unstyled text-start small mt-3">
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Hardware Repair & Upgrade</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Software Installation & Troubleshooting</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Virus & Malware Removal</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Data Recovery</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Performance Optimization</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary mt-3">Book a Service</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card: Network Solutions -->
+                <div class="col-md-6 col-lg-4" id="network">
+                    <div class="card service-card h-100 animate__animated animate__fadeInUp">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <h3>Network Solutions</h3>
+                            <p class="text-muted">Design, implementation, and management of robust and secure network infrastructures.</p>
+                            <ul class="list-unstyled text-start small mt-3">
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Network Setup & Configuration</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Wi-Fi Optimization</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> VPN & Remote Access</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Network Troubleshooting</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Structured Cabling</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary mt-3">Consult Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card: Data Backup & Recovery -->
+                <div class="col-md-6 col-lg-4" id="data-recovery">
+                    <div class="card service-card h-100 animate__animated animate__fadeInUp animate__delay-1s">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3>Data Backup & Recovery</h3>
+                            <p class="text-muted">Secure solutions to protect your critical data and ensure business continuity.</p>
+                            <ul class="list-unstyled text-start small mt-3">
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Cloud Backup Solutions</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> On-Premise Backup</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Disaster Recovery Planning</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Data Restoration Services</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Data Migration</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary mt-3">Protect My Data</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card: Billing Solutions -->
+                <div class="col-md-6 col-lg-4" id="billing">
+                    <div class="card service-card h-100 animate__animated animate__fadeInUp animate__delay-2s">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                            </div>
+                            <h3>Custom Billing Solutions</h3>
+                            <p class="text-muted">Develop bespoke billing and invoicing systems for streamlined financial operations.</p>
+                            <ul class="list-unstyled text-start small mt-3">
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Invoice Automation</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Payment Gateway Integration</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Reporting & Analytics</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Subscription Management</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i> Custom Features</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary mt-3">Get a Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section (Copied from index.html) -->
+    <section class="cta-section py-5">
+        <div class="container cta-content">
+            <h2 class="cta-title display-5 mb-4 animate__animated animate__fadeIn">Ready to Enhance Your Digital Security?</h2>
+            <p class="lead mb-5 animate__animated animate__fadeIn animate__delay-1s">Contact us today for a free consultation and let's discuss how we can protect and grow your business.</p>
+            <a href="contact.html" class="btn cta-btn btn-lg px-5 animate__animated animate__pulse animate__infinite">Get Free Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer (Copied from index.html) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <h3 class="text-white mb-4"><i class="fas fa-shield-alt text-primary me-2"></i> THE2D</h3>
+                    <p>Your trusted partner for cybersecurity, web development and IT solutions in Perambalur. We deliver excellence with every service.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-md-0 footer-links">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0 footer-links">
+                    <h5>Our Services</h5>
+                    <ul>
+                        <li><a href="services.html#cybersecurity">Cybersecurity</a></li>
+                        <li><a href="services.html#webdev">Web Development</a></li>
+                        <li><a href="services.html#pcservices">PC/Laptop Services</a></li>
+                        <li><a href="services.html#billing">Billing Solutions</a></li>
+                        <li><a href="services.html">All Services</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><i class="fas fa-map-marker-alt me-2 text-primary"></i> Perambalur</li>
+                        <li class="mb-3"><i class="fas fa-envelope me-2 text-primary"></i><a href="mailto:enquiryat2d.com">enquiryat2d.com</a> </li>
+                        <li class="mb-3"><i class="fas fa-clock me-2 text-primary"></i> Mon-Sat: 9AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Local Business Section -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div itemscope itemtype="http://schema.org/LocalBusiness">
+                        <h4 class="text-white"><span itemprop="name">THE2D</span> - IT Services in <span itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="addressLocality">Tamil Nadu</span></span></h4>
+                        <p class="text-muted">We serve all areas of Tamil Nadu </p>
+                        <ul class="list-inline">
+                            <li class="list-inline-item">Perambalur</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright text-center">
+                <p class="mb-0">&copy; 2025 THE2D. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button (Copied from index.html) -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animate on Scroll JS (if used for service cards) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // Initialize AOS
+        AOS.init();
+
+        // Navbar scroll effect (Copied from index.html)
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled', 'shadow-sm');
+            } else {
+                navbar.classList.remove('scrolled', 'shadow-sm');
+            }
+        });
+
+        // Back to top button (Copied from index.html)
+        const backToTopButton = document.querySelector('.back-to-top');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.add('active');
+            } else {
+                backToTopButton.classList.remove('active');
+            }
+        });
+
+        backToTopButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Service card animation on scroll (Copied from index.html logic)
+        function animateServiceCards(entries, observer) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate__animated', 'animate__fadeInUp'); // Add animate.css classes
+                    observer.unobserve(entry.target);
+                }
+            });
+        }
+
+        const serviceCards = document.querySelectorAll('.service-card');
+        if (serviceCards.length > 0) {
+            const serviceCardObserver = new IntersectionObserver(animateServiceCards, {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.3
+            });
+            serviceCards.forEach(card => {
+                serviceCardObserver.observe(card);
+            });
+        }
+    </script>
+</body>
+</html>

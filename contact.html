@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Contact THE2D for expert IT services in Perambalur. Get in touch for cybersecurity, web development, PC repair, network solutions, data backup, and custom billing solutions. Free consultation available.">
+    <meta name="keywords" content="contact IT company Perambalur, cybersecurity help, web development quote, PC repair contact, IT support Perambalur, network solutions inquiry, data recovery contact, billing software support">
+    <meta name="author" content="THE2D">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="IN-TN">
+    <meta name="geo.placename" content="Perambalur">
+    <meta name="geo.position" content="11.2345;78.8901"> <!-- Replace with actual coordinates of Perambalur -->
+    <meta name="ICBM" content="11.2345, 78.8901"> <!-- Replace with actual coordinates of Perambalur -->
+    <title>THE2D | Contact Us</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <!-- Embedded Custom CSS -->
+    <style>
+        :root {
+            --primary: #5a2e96; /* A shade of purple */
+            --primary-dark: #3f1e6b; /* A darker purple */
+            --secondary: #6c757d;
+            --dark: #212529; /* Black */
+            --light: #f8f9fa;
+            --cta-background: #212525; /* Black background for CTA section */
+            --cta-text-color: #ffffff; /* White text for CTA section */
+            --cta-button-bg: #5a2e96; /* Purple button background */
+            --cta-button-text: #ffffff; /* White button text */
+            --cta-button-hover-bg: #3f1e6b; /* Darker purple on hover */
+        }
+
+        /* Base Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            padding-top: 80px;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        .navbar {
+            box-shadow: 0 2px 30px rgba(0,0,0,0.1);
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            transition: all 0.4s ease;
+            padding: 15px 0;
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand:hover {
+            transform: scale(1.05);
+        }
+
+        .nav-link {
+            font-weight: 500;
+            padding: 0.5rem 1.2rem !important;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--primary) !important;
+        }
+
+        .nav-link.active:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 1.2rem;
+            width: calc(100% - 2.4rem);
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            animation: underlineGrow 0.3s ease-out;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 120px 0 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section:before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 300px;
+            height: 300px;
+            background: rgba(90, 46, 150, 0.1); /* Adjusted to primary purple */
+            border-radius: 50%;
+            z-index: 0;
+            animation: pulse 8s infinite alternate;
+        }
+
+        .hero-section:after {
+            content: '';
+            position: absolute;
+            bottom: -100px;
+            left: -100px;
+            width: 400px;
+            height: 400px;
+            background: rgba(90, 46, 150, 0.05); /* Adjusted to primary purple */
+            border-radius: 50%;
+            z-index: 0;
+            animation: pulse 10s infinite alternate;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            margin-bottom: 30px;
+            max-width: 500px; /* Constrain width for better readability */
+            margin-left: auto; /* Center the text block */
+            margin-right: auto; /* Center the text block */
+        }
+
+        .hero-image {
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transform: perspective(1000px) rotateY(-10deg);
+            transition: all 0.5s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-image:hover {
+            transform: perspective(1000px) rotateY(0deg);
+        }
+
+        /* Sections */
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            animation: underlineGrow 0.5s ease-out;
+        }
+
+        .section-subtitle {
+            color: var(--secondary);
+            margin-bottom: 40px;
+        }
+
+        /* Contact Form and Info Section */
+        .contact-info li {
+            font-size: 1.1rem;
+            color: var(--dark);
+        }
+        .contact-info li i {
+            font-size: 1.4rem;
+        }
+        .contact-info li a {
+            color: var(--dark);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        .contact-info li a:hover {
+            color: var(--primary);
+        }
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--cta-background); /* Black background for CTA */
+            color: var(--cta-text-color); /* White text for CTA */
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%); /* Lighter opacity for pattern on black */
+            animation: rotate 20s linear infinite;
+            z-index: 0;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-title {
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .cta-btn {
+            background: var(--cta-button-bg); /* Purple button background */
+            color: var(--cta-button-text); /* White button text */
+            font-weight: 600;
+            padding: 12px 30px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border: none; /* Remove default bootstrap button border */
+        }
+
+        .cta-btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: all 0.5s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--cta-button-hover-bg); /* Darker purple on hover */
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3); /* Slightly stronger shadow on hover */
+        }
+
+        .cta-btn:hover:before {
+            left: 100%;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+            position: relative;
+        }
+
+        .footer:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-dark)); /* Uses new primary purple gradient */
+        }
+
+        .footer-links h5 {
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-links h5:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--primary); /* Uses new primary purple */
+            transition: all 0.3s ease;
+        }
+
+        .footer-links h5:hover:after {
+            width: 80px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary); /* Uses new primary purple */
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            margin-top: 30px;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary); /* Uses new primary purple */
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            box-shadow: 0 5px 20px rgba(90, 46, 150, 0.3); /* Adjusted shadow color */
+            z-index: 99;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-dark); /* Uses new primary dark purple */
+            transform: translateY(-3px) scale(1.1);
+        }
+
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* General Primary Button Styling */
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            border-color: var(--primary-dark);
+        }
+
+        /* Adjust elements using text-primary or other primary colors */
+        .navbar-brand .text-primary,
+        .hero-content .text-primary {
+            color: var(--primary) !important;
+        }
+
+        /* Animations */
+        @keyframes underlineGrow {
+            from {
+                width: 0;
+            }
+            to {
+                width: 50px;
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            100% {
+                transform: scale(1.1);
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 992px) {
+            .hero-section {
+                padding: 100px 0 80px;
+                text-align: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-image {
+                margin-top: 50px;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-brand {
+                font-size: 1.5rem;
+            }
+
+            .hero-section {
+                padding: 80px 0 60px;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .stat-item {
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+
+    <!-- Schema.org for Contact Page -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact THE2D",
+      "url": "https://the2d.com/contact.html",
+      "description": "Get in touch with THE2D for cybersecurity, web development, and IT solutions in Perambalur, Tamil Nadu.",
+      "telephone": "+91 9876543210",
+      "email": "enquiry@the2d.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Tech Street",
+        "addressLocality": "Perambalur",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600001",
+        "addressCountry": "IN"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+91 9876543210",
+          "contactType": "customer service"
+        },
+        {
+          "@type": "ContactPoint",
+          "email": "enquiry@the2d.com",
+          "contactType": "sales"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navbar (Copied from index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-alt text-primary me-2"></i> THE2D
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li> <!-- Active link for this page -->
+                    <li class="nav-item"><a class="btn btn-primary ms-2" href="contact.html">Get Started</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section for Contact Page -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center hero-content">
+                    <h1 class="hero-title display-4 fw-bold animate__animated animate__fadeInDown">Get In Touch With Us</h1>
+                    <p class="hero-subtitle text-center animate__animated animate__fadeIn animate__delay-1s">We're here to answer your questions and provide expert IT solutions.</p>
+                    <div class="mt-4 animate__animated animate__fadeIn animate__delay-1s">
+                        <a href="#contactFormSection" class="btn btn-primary btn-lg px-4">Send a Message</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form and Info Section -->
+    <section class="py-5 my-5 bg-light" id="contactFormSection">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <h2 class="section-title animate__animated animate__fadeIn">Send Us a Message</h2>
+                    <p class="section-subtitle animate__animated animate__fadeIn animate__delay-1s">Fill out the form below and we'll get back to you shortly.</p>
+                    <form id="contactForm">
+                        <div class="mb-3 animate__animated animate__fadeInUp">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3 animate__animated animate__fadeInUp animate__delay-1s">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="mb-3 animate__animated animate__fadeInUp animate__delay-2s">
+                            <input type="tel" class="form-control" placeholder="Phone Number (Optional)">
+                        </div>
+                        <div class="mb-3 animate__animated animate__fadeInUp animate__delay-3s">
+                            <select class="form-select">
+                                <option selected disabled>Select Service of Interest</option>
+                                <option>Cybersecurity Solutions</option>
+                                <option>Web Development</option>
+                                <option>PC & Laptop Services</option>
+                                <option>Network Solutions</option>
+                                <option>Data Backup & Recovery</option>
+                                <option>Custom Billing Solutions</option>
+                                <option>General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="mb-3 animate__animated animate__fadeInUp animate__delay-4s">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg animate__animated animate__pulse animate__infinite">Send Message</button>
+                    </form>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title animate__animated animate__fadeIn">Contact Information</h2>
+                    <p class="section-subtitle animate__animated animate__fadeIn animate__delay-1s">Find us, call us, or email us directly.</p>
+                    <div class="card shadow-sm animate__animated animate__fadeInUp animate__delay-2s">
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled contact-info">
+                                <li class="mb-3"><i class="fas fa-map-marker-alt me-3 text-primary"></i> 123 Tech Street, Perambalur - 600001, Tamil Nadu, India</li>
+                                <li class="mb-3"><i class="fas fa-phone me-3 text-primary"></i> <a href="tel:+919876543210">+91 9876543210</a></li>
+                                <li class="mb-3"><i class="fas fa-envelope me-3 text-primary"></i> <a href="mailto:enquiry@the2d.com">enquiry@the2d.com</a></li>
+                                <li class="mb-3"><i class="fas fa-clock me-3 text-primary"></i> Mon-Sat: 9AM - 7PM</li>
+                            </ul>
+                            <div class="map-container mt-4 rounded overflow-hidden">
+                                <!-- Google Maps Embed - REPLACE THIS SRC WITH YOUR ACTUAL EMBED CODE -->
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.0736162234557!2d78.69747961479365!3d10.790487092350713!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDA1JzQyLjEiTiA4MMKwMTYnMTcuMSJF!5e0!3m2!1sen!2sin!4v1678825800000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section (Copied from index.html) -->
+    <section class="cta-section py-5">
+        <div class="container cta-content">
+            <h2 class="cta-title display-5 mb-4 animate__animated animate__fadeIn">Ready to Enhance Your Digital Security?</h2>
+            <p class="lead mb-5 animate__animated animate__fadeIn animate__delay-1s">Contact us today for a free consultation and let's discuss how we can protect and grow your business.</p>
+            <a href="contact.html" class="btn cta-btn btn-lg px-5 animate__animated animate__pulse animate__infinite">Get Free Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer (Copied from index.html) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <h3 class="text-white mb-4"><i class="fas fa-shield-alt text-primary me-2"></i> THE2D</h3>
+                    <p>Your trusted partner for cybersecurity, web development and IT solutions in Perambalur. We deliver excellence with every service.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-md-0 footer-links">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0 footer-links">
+                    <h5>Our Services</h5>
+                    <ul>
+                        <li><a href="services.html#cybersecurity">Cybersecurity</a></li>
+                        <li><a href="services.html#webdev">Web Development</a></li>
+                        <li><a href="services.html#pcservices">PC/Laptop Services</a></li>
+                        <li><a href="services.html#billing">Billing Solutions</a></li>
+                        <li><a href="services.html">All Services</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><i class="fas fa-map-marker-alt me-2 text-primary"></i> Perambalur</li>
+                        <li class="mb-3"><i class="fas fa-envelope me-2 text-primary"></i><a href="mailto:enquiryat2d.com">enquiryat2d.com</a> </li>
+                        <li class="mb-3"><i class="fas fa-clock me-2 text-primary"></i> Mon-Sat: 9AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Local Business Section -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div itemscope itemtype="http://schema.org/LocalBusiness">
+                        <h4 class="text-white"><span itemprop="name">THE2D</span> - IT Services in <span itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="addressLocality">Tamil Nadu</span></span></h4>
+                        <p class="text-muted">We serve all areas of Tamil Nadu </p>
+                        <ul class="list-inline">
+                            <li class="list-inline-item">Perambalur</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright text-center">
+                <p class="mb-0">&copy; 2025 THE2D. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button (Copied from index.html) -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animate on Scroll JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // Initialize AOS
+        AOS.init();
+
+        // Navbar scroll effect (Copied from index.html)
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled', 'shadow-sm');
+            } else {
+                navbar.classList.remove('scrolled', 'shadow-sm');
+            }
+        });
+
+        // Back to top button (Copied from index.html)
+        const backToTopButton = document.querySelector('.back-to-top');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.add('active');
+            } else {
+                backToTopButton.classList.remove('active');
+            }
+        });
+
+        backToTopButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Optional: Add form submission handling here
+        // const contactForm = document.getElementById('contactForm');
+        // if (contactForm) {
+        //     contactForm.addEventListener('submit', function(e) {
+        //         e.preventDefault();
+        //         // Add your form submission logic here (e.g., send via AJAX to a backend)
+        //         alert('Message sent! (This is a demo, form submission not implemented)');
+        //         contactForm.reset(); // Clear the form
+        //     });
+        // }
+    </script>
+</body>
+</html>
